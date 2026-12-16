@@ -1,0 +1,13 @@
+[project]
+name = "pytrio-example-dpo-hh-rlhf"
+version = "0.1.0"
+description = "DPO preference optimization on Anthropic/hh-rlhf using PyTRIO forward_backward_custom"
+requires-python = ">=3.10"
+dependencies = [
+    "pytrio",
+    "datasets",
+    "tqdm",
+    "swanlab",
+    "numpy",
+    "torch",
+]

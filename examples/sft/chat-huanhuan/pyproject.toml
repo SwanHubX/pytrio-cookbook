@@ -1,0 +1,13 @@
+[project]
+name = "pytrio-example-chat-huanhuan"
+version = "0.1.0"
+description = "Role-playing SFT example (Chat-Huanhuan) with sync and async PyTRIO training scripts"
+requires-python = ">=3.10"
+dependencies = [
+    "pytrio",
+    "transformers",
+    "modelscope",
+    "tqdm",
+    "swanlab",
+    "numpy",
+]

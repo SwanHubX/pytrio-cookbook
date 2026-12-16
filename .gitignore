@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments & uv
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+
+# Experiment tracking & local artifacts
+swanlog/
+wandb/
+logs/
+outputs/
+checkpoints/
+results/
+eval-results*.json
+*.tar
+*.tar.gz
+*.jsonl
+*.parquet
+*.npz
+
+# Downloaded datasets & caches
+data/
+dataset/
+datasets/
+.cache/
+.huggingface/
+.modelscope/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

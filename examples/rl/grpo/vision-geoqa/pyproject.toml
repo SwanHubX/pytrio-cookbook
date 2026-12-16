@@ -1,0 +1,17 @@
+[project]
+name = "pytrio-example-grpo-vision-geoqa"
+version = "0.1.0"
+description = "Multimodal Vision GRPO on GeoQA using PyTRIO ImageChunk and async importance_sampling"
+requires-python = ">=3.10"
+dependencies = [
+    "pytrio>=0.2.7",
+    "datasets>=5.0.0",
+    "huggingface_hub",
+    "numpy",
+    "pillow",
+    "swanlab",
+    "tqdm",
+    "transformers",
+    "torch",
+    "torchvision",
+]
