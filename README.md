@@ -1,10 +1,6 @@
 <h1 align="center">PyTRIO Cookbook</h1>
 
 <div align="center">
-  <img src="assets/pytrio-infra.gif" width="88%" alt="PyTRIO SDK & Cloud Training Workflow" />
-</div>
-
-<div align="center">
 
 [![Docs](https://img.shields.io/badge/Docs-docs.pytrio.com-2563eb)](https://docs.pytrio.com)
 [![PyPI](https://img.shields.io/pypi/v/pytrio)](https://pypi.org/project/pytrio/)
@@ -23,7 +19,7 @@
 
 ## 安装与准备
 
-1. 访问 [PyTRIO 官网](https://pytrio.cn) 注册账号并获取访问权限（文档见 [docs.pytrio.com](https://docs.pytrio.com)）。
+1. 访问 [PyTRIO 官网](https://pytrio.cn) 注册账号并获取 API Key
 2. 安装 [`uv`](https://docs.astral.sh/uv/) 与 PyTRIO CLI 并登录（或将密钥导出为环境变量 `PYTRIO_API_KEY`）：
    ```bash
    pip install -U pytrio
