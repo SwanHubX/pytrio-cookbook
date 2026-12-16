@@ -110,35 +110,6 @@ trio checkpoint download trio://<run_id>/sampler_weights/<name> -o ./checkpoint
   - [**SWE-Gym**](examples/agentic-rl/swegym/) — 真实编码 Agent Harness RL（对接外部 [Rondo-RL](https://github.com/KMnO4-zx/Rondo-RL) + Codex + Docker 仓库容器与单元测试判分）。
   - [**AgentOPSD**](examples/agentic-rl/agentopsd/) — 长轨迹 Agent 在线自蒸馏（ALFWorld + SkillBank 同快照 Self-Teacher + 轮次级信用分配）。
 
-### 按特性速查
-
-| 案例 | 路径 | 形态 | 关键特性 / 核心 API | 官方文档 |
-| :--- | :--- | :--- | :--- | :--- |
-| What is trio? | [`getting-started/what-is-trio`](examples/getting-started/what-is-trio/) | 单脚本 | 最小 LoRA SFT、`cross_entropy`、采样对比 | [文档](https://docs.pytrio.com/examples/getting-started/what-is-trio) |
-| Chat-甄嬛 | [`sft/chat-huanhuan`](examples/sft/chat-huanhuan/) | 同步 + 异步 | 角色 SFT、assistant-only mask、SwanLab | [文档](https://docs.pytrio.com/examples/sft/chat_huanhuan) |
-| Decision Model Jev | [`sft/decision-model-jev`](examples/sft/decision-model-jev/) | 多文件项目 | 稀疏 marker SFT、自定义 Jinja、`prompt_logprobs`、温度校准 | [文档](https://docs.pytrio.com/examples/sft/decision-model-jev) |
-| DPO (HH-RLHF) | [`preference/dpo/hh-rlhf`](examples/preference/dpo/hh-rlhf/) | 单脚本 | `forward_backward_custom`、pairwise loss、Reference logprob | [文档](https://docs.pytrio.com/examples/preference/dpo) |
-| GRPO (GSM8K) | [`rl/grpo/gsm8k`](examples/rl/grpo/gsm8k/) | 同步 + 异步 | group-relative advantage、内置 `importance_sampling` | [文档](https://docs.pytrio.com/examples/rl/grpo) |
-| GRPO (Vision GeoQA) | [`rl/grpo/vision-geoqa`](examples/rl/grpo/vision-geoqa/) | 多文件项目 | 多模态 `ImageChunk`、视觉 RLVR、固定集异步评测 | [文档](https://docs.pytrio.com/examples/rl/vision-grpo) |
-| GSPO (DAPO-Math) | [`rl/gspo/dapo-math`](examples/rl/gspo/dapo-math/) | 多文件项目 | `forward_backward_custom`、序列级裁剪、AIME 2025 评测 | [文档](https://docs.pytrio.com/examples/rl/gspo) |
-| OPD (DeepMath) | [`distillation/opd/deepmath`](examples/distillation/opd/deepmath/) | 同步 + 异步 | Teacher `compute_logprobs`、reverse KL、`importance_sampling` | [文档](https://docs.pytrio.com/examples/distillation/opd) |
-| OPD (Medical) | [`distillation/opd/medical`](examples/distillation/opd/medical/) | 多文件项目 | 多阶段 SFT + SAR-OPD + 双教师 IDT-OPD、MedQA / C-Eval 评测 | [文档](https://docs.pytrio.com/examples/distillation/medical-opd) |
-| OPSD (OpenThoughts) | [`distillation/opsd/openthoughts-math`](examples/distillation/opsd/openthoughts-math/) | 多文件项目 | 同源特权 Teacher、`compute_logprobs_async`、同步 + 异步 | [文档](https://docs.pytrio.com/examples/distillation/opsd) |
-| Search-R1 | [`agentic-rl/search-r1`](examples/agentic-rl/search-r1/) | 多文件项目 | 多轮搜索工具调用（DeepSeek / Wikipedia / Keenable）、observation mask | [文档](https://docs.pytrio.com/examples/agentic-rl/search-r1) |
-| ReTool | [`agentic-rl/retool`](examples/agentic-rl/retool/) | 多文件项目 | 代码解释器工具、本地 subprocess 沙箱、内置 `ppo` | [文档](https://docs.pytrio.com/examples/agentic-rl/retool) |
-| ALFWorld | [`agentic-rl/alfworld`](examples/agentic-rl/alfworld/) | 多文件项目 | Python ≥ 3.13、长轨迹具身环境（TextWorld/PDDL）、内置 `ppo` | [文档](https://docs.pytrio.com/examples/agentic-rl/alfworld) |
-| Spec-o3 | [`agentic-rl/spec-o3`](examples/agentic-rl/spec-o3/) | 多文件项目 | 多模态天文光谱缩放工具、Cold-start SFT + 工具 GRPO | [文档](https://docs.pytrio.com/examples/agentic-rl/spec-o3) |
-| SWE-Gym | [`agentic-rl/swegym`](examples/agentic-rl/swegym/) | 外部 Harness 集成 | 对接 Rondo-RL + Codex + Docker 仓库环境、GRPO | [文档](https://docs.pytrio.com/examples/agentic-rl/swegym) |
-| AgentOPSD | [`agentic-rl/agentopsd`](examples/agentic-rl/agentopsd/) | 多文件项目 | Python ≥ 3.13、ALFWorld + SkillBank、同快照自蒸馏 | [文档](https://docs.pytrio.com/examples/agentic-rl/agentopsd) |
-
-每个案例目录均包含完整的 `README.md`（核心要点、文件说明、环境准备、启动命令与预期结果）以及独立的 `pyproject.toml`。
-
-### 目录结构约定
-
-- **两级目录**（`examples/<category>/<case>/`）：`getting-started/`、`sft/`、`agentic-rl/`
-- **三级目录**（`examples/<category>/<algorithm>/<task>/`）：`preference/`、`rl/`、`distillation/`（算法目录附带 `README.md` 对比同算法下不同任务）
-
----
 
 ## 文档与资源
 
