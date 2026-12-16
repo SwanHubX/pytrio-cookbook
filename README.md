@@ -16,7 +16,7 @@
 我们为社区提供一套面向远程大模型后训练与推理的工具与实践案例，主要包括 **`pytrio`** 与 **`pytrio-cookbook`**：
 
 - **`pytrio`** 是面向研究者与开发者的远程大模型训练与推理 Python SDK。你的本地代码负责数据准备、训练循环与环境交互，分布式前向/反向传播、优化器更新、采样与权重存储由 PyTRIO 云端自动弹性完成。
-- **`pytrio-cookbook`**（本仓库）是 PyTRIO 官方案例仓库，提供覆盖 SFT、偏好优化、强化学习、在线蒸馏与 Agentic RL 的真实可运行案例。与框架型仓库不同，**本仓库不做公共训练框架封装**——每个案例独立成目录、自带独立 `pyproject.toml` 并直接调用原生 `import pytrio as trio`，方便按需查阅、复制与二次改造（如需封装式训练框架，可参考 [SwanHubX/triotune](https://github.com/SwanHubX/triotune)）。
+- **`pytrio-cookbook`**（本仓库）是 PyTRIO 官方案例仓库，提供覆盖 SFT、偏好优化、强化学习、在线蒸馏与 Agentic RL 的真实可运行案例。与框架型仓库不同，**本仓库不做公共训练框架封装**——每个案例独立成目录、自带独立 `pyproject.toml` 并直接调用原生 `import pytrio as trio`，方便按需查阅、复制与二次改造（如需封装式训练框架，可参考 [triotune](https://github.com/SwanHubX/triotune)）。
 
 ---
 
@@ -87,27 +87,27 @@ trio checkpoint download trio://<run_id>/sampler_weights/<name> -o ./checkpoint
 
 本仓库收录了 PyTRIO 官方文档全部 **6 大类 16 个完整案例**，统一存放在 `examples/` 目录下：
 
-- **入门（`getting-started/`）**：
+- **入门**：
   - [**What is trio?**](examples/getting-started/what-is-trio/) — 3 条样本跑通 LoRA SFT 与 Base / SFT 采样对比的最小入门脚本。
-- **监督微调（`sft/`）**：
+- **监督微调**：
   - [**Chat-甄嬛**](examples/sft/chat-huanhuan/) — 角色扮演 SFT，提供同步版与异步版（速度约 1.5x）及 SwanLab 曲线记录。
   - [**Decision Model Jev**](examples/sft/decision-model-jev/) — 固定候选决策模型，涵盖自定义 Jinja 模板、marker 稀疏 SFT、候选概率推理与温度校准。
-- **偏好优化（`preference/`）**：
-  - [**DPO · HH-RLHF**](examples/preference/dpo/hh-rlhf/) — 基于 `forward_backward_custom` 与 Reference logprobs 在本地 PyTorch 实现标准 DPO pairwise loss（算法总览见 [`preference/dpo/`](examples/preference/dpo/)）。
-- **强化学习（`rl/`）**：
-  - [**GRPO · GSM8K**](examples/rl/grpo/gsm8k/) — 数学应用题可验证奖励 RLVR（同步 + 异步双版本，内置 `importance_sampling`）。
-  - [**GRPO · Vision GeoQA**](examples/rl/grpo/vision-geoqa/) — 多模态几何推理视觉 GRPO，展示 `ImageChunk` 长度对齐、异步训练与固定集评测（GRPO 任务对比见 [`rl/grpo/`](examples/rl/grpo/)）。
-  - [**GSPO · DAPO-Math**](examples/rl/gspo/dapo-math/) — 基于 `forward_backward_custom` 实现序列级重要性比率裁剪，并在 AIME 2025 上评测（算法总览见 [`rl/gspo/`](examples/rl/gspo/)）。
-- **在线蒸馏（`distillation/`）**：
-  - [**OPD · DeepMath**](examples/distillation/opd/deepmath/) — 通用数学单教师在线蒸馏（同步 + 异步双版本，`Qwen3.5-4B` ← `Qwen3.6-27B`）。
-  - [**OPD · Medical**](examples/distillation/opd/medical/) — 医疗领域多阶段 SFT + SAR-OPD + 双教师交替 IDT-OPD，兼顾领域提升与通用能力防遗忘（OPD 任务对比见 [`distillation/opd/`](examples/distillation/opd/)）。
-  - [**OPSD · OpenThoughts-Math**](examples/distillation/opsd/openthoughts-math/) — 同源特权 Teacher 在线自蒸馏（同步 + 异步双版本）与 AIME 2025 评测（算法总览见 [`distillation/opsd/`](examples/distillation/opsd/)）。
-- **智能体强化学习（`agentic-rl/`）**：
+- **偏好优化**：
+  - [**DPO / HH-RLHF**](examples/preference/dpo/hh-rlhf/) — 基于 `forward_backward_custom` 与 Reference logprobs 在本地 PyTorch 实现标准 DPO pairwise loss（算法总览见 [`preference/dpo/`](examples/preference/dpo/)）。
+- **强化学习**：
+  - [**GRPO / GSM8K**](examples/rl/grpo/gsm8k/) — 数学应用题可验证奖励 RLVR（同步 + 异步双版本，内置 `importance_sampling`）。
+  - [**GRPO / Vision GeoQA**](examples/rl/grpo/vision-geoqa/) — 多模态几何推理视觉 GRPO，展示 `ImageChunk` 长度对齐、异步训练与固定集评测（GRPO 任务对比见 [`rl/grpo/`](examples/rl/grpo/)）。
+  - [**GSPO / DAPO-Math**](examples/rl/gspo/dapo-math/) — 基于 `forward_backward_custom` 实现序列级重要性比率裁剪，并在 AIME 2025 上评测（算法总览见 [`rl/gspo/`](examples/rl/gspo/)）。
+- **在线蒸馏**：
+  - [**OPD / DeepMath**](examples/distillation/opd/deepmath/) — 通用数学单教师在线蒸馏（同步 + 异步双版本，`Qwen3.5-4B` ← `Qwen3.6-27B`）。
+  - [**OPD / Medical**](examples/distillation/opd/medical/) — 医疗领域多阶段 SFT + SAR-OPD + 双教师交替 IDT-OPD，兼顾领域提升与通用能力防遗忘（OPD 任务对比见 [`distillation/opd/`](examples/distillation/opd/)）。
+  - [**OPSD / OpenThoughts-Math**](examples/distillation/opsd/openthoughts-math/) — 同源特权 Teacher 在线自蒸馏（同步 + 异步双版本）与 AIME 2025 评测（算法总览见 [`distillation/opsd/`](examples/distillation/opsd/)）。
+- **智能体强化学习**：
   - [**Search-R1**](examples/agentic-rl/search-r1/) — 多轮搜索工具 RL（支持 DeepSeek Search / Wikipedia / Keenable 后端与 observation mask）。
   - [**ReTool**](examples/agentic-rl/retool/) — 代码解释器工具 RL（本地 Python subprocess 沙箱 + AIME 2025 `retool` / `text-only` 评测）。
   - [**ALFWorld**](examples/agentic-rl/alfworld/) — 长轨迹具身文本环境 RL（最高 50 轮 / 12k tokens，内置 `ppo`）。
   - [**Spec-o3**](examples/agentic-rl/spec-o3/) — 多模态天文光谱工具调用 Agent（Cold-start SFT + 多模态工具 GRPO）。
-  - [**SWE-Gym**](examples/agentic-rl/swegym/) — 真实编码 Agent Harness RL（对接外部 Rondo-RL + Codex + Docker 仓库容器与单元测试判分）。
+  - [**SWE-Gym**](examples/agentic-rl/swegym/) — 真实编码 Agent Harness RL（对接外部 [Rondo-RL](https://github.com/KMnO4-zx/Rondo-RL) + Codex + Docker 仓库容器与单元测试判分）。
   - [**AgentOPSD**](examples/agentic-rl/agentopsd/) — 长轨迹 Agent 在线自蒸馏（ALFWorld + SkillBank 同快照 Self-Teacher + 轮次级信用分配）。
 
 ### 按特性速查
