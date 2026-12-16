@@ -2,11 +2,6 @@
 
 <div align="center">
 
-[![Docs](https://img.shields.io/badge/Docs-docs.pytrio.com-2563eb)](https://docs.pytrio.com)
-[![PyPI](https://img.shields.io/pypi/v/pytrio)](https://pypi.org/project/pytrio/)
-[![Agent Skill](https://img.shields.io/badge/Agent_Skill-pytrio--skill-16a34a)](https://github.com/SwanHubX/pytrio-skill)
-[![SwanLab](https://img.shields.io/badge/Tracking-SwanLab-f97316)](https://github.com/SwanHubX/SwanLab)
-
 </div>
 
 我们为社区提供一套面向远程大模型后训练与推理的工具与实践案例，主要包括 `pytrio`、`pytrio-cookbook` 与 `triotune`：
