@@ -93,15 +93,15 @@ trio checkpoint download trio://<run_id>/sampler_weights/<name> -o ./checkpoint
   - [**Chat-甄嬛**](examples/sft/chat-huanhuan/) — 角色扮演 SFT，提供同步版与异步版（速度约 1.5x）及 SwanLab 曲线记录。
   - [**Decision Model Jev**](examples/sft/decision-model-jev/) — 固定候选决策模型，涵盖自定义 Jinja 模板、marker 稀疏 SFT、候选概率推理与温度校准。
 - **偏好优化**：
-  - [**DPO / HH-RLHF**](examples/preference/dpo/hh-rlhf/) — 基于 `forward_backward_custom` 与 Reference logprobs 在本地 PyTorch 实现标准 DPO pairwise loss（算法总览见 [`preference/dpo/`](examples/preference/dpo/)）。
+  - [**DPO / HH-RLHF**](examples/preference/dpo/hh-rlhf/) — 基于 `forward_backward_custom` 与 Reference logprobs 在本地 PyTorch 实现标准 DPO pairwise loss。
 - **强化学习**：
   - [**GRPO / GSM8K**](examples/rl/grpo/gsm8k/) — 数学应用题可验证奖励 RLVR（同步 + 异步双版本，内置 `importance_sampling`）。
-  - [**GRPO / Vision GeoQA**](examples/rl/grpo/vision-geoqa/) — 多模态几何推理视觉 GRPO，展示 `ImageChunk` 长度对齐、异步训练与固定集评测（GRPO 任务对比见 [`rl/grpo/`](examples/rl/grpo/)）。
-  - [**GSPO / DAPO-Math**](examples/rl/gspo/dapo-math/) — 基于 `forward_backward_custom` 实现序列级重要性比率裁剪，并在 AIME 2025 上评测（算法总览见 [`rl/gspo/`](examples/rl/gspo/)）。
+  - [**GRPO / Vision GeoQA**](examples/rl/grpo/vision-geoqa/) — 多模态几何推理视觉 GRPO，展示 `ImageChunk` 长度对齐、异步训练与固定集评测。
+  - [**GSPO / DAPO-Math**](examples/rl/gspo/dapo-math/) — 基于 `forward_backward_custom` 实现序列级重要性比率裁剪，并在 AIME 2025 上评测。
 - **在线蒸馏**：
   - [**OPD / DeepMath**](examples/distillation/opd/deepmath/) — 通用数学单教师在线蒸馏（同步 + 异步双版本，`Qwen3.5-4B` ← `Qwen3.6-27B`）。
-  - [**OPD / Medical**](examples/distillation/opd/medical/) — 医疗领域多阶段 SFT + SAR-OPD + 双教师交替 IDT-OPD，兼顾领域提升与通用能力防遗忘（OPD 任务对比见 [`distillation/opd/`](examples/distillation/opd/)）。
-  - [**OPSD / OpenThoughts-Math**](examples/distillation/opsd/openthoughts-math/) — 同源特权 Teacher 在线自蒸馏（同步 + 异步双版本）与 AIME 2025 评测（算法总览见 [`distillation/opsd/`](examples/distillation/opsd/)）。
+  - [**OPD / Medical**](examples/distillation/opd/medical/) — 医疗领域多阶段 SFT + SAR-OPD + 双教师交替 IDT-OPD，兼顾领域提升与通用能力防遗忘。
+  - [**OPSD / OpenThoughts-Math**](examples/distillation/opsd/openthoughts-math/) — 同源特权 Teacher 在线自蒸馏（同步 + 异步双版本）与 AIME 2025 评测。
 - **智能体强化学习**：
   - [**Search-R1**](examples/agentic-rl/search-r1/) — 多轮搜索工具 RL（支持 DeepSeek Search / Wikipedia / Keenable 后端与 observation mask）。
   - [**ReTool**](examples/agentic-rl/retool/) — 代码解释器工具 RL（本地 Python subprocess 沙箱 + AIME 2025 `retool` / `text-only` 评测）。
