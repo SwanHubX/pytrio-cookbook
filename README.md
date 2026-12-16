@@ -39,9 +39,9 @@
 
 ---
 
-## PyTRIO 原语
+## PyTRIO
 
-下面用十几行代码展示 PyTRIO 微调与采样的核心原语（完整 API 与异步/多模态/自定义 Loss 说明见 [快速开始文档](https://docs.pytrio.com/guide/get-started/quick-start)）：
+下面用十几行代码展示 PyTRIO 微调与采样的核心API（更多说明见 [快速开始](https://docs.pytrio.com/guide/get-started/quick-start)）：
 
 ```python
 import pytrio as trio
@@ -68,7 +68,7 @@ sampling_client.sample(
 weights = training_client.save_weights_for_sampler(name="my-sampler").result()
 ```
 
-- 最小入门 SFT 闭环见 [`examples/getting-started/what-is-trio/train.py`](examples/getting-started/what-is-trio/train.py)。
+- 最小入门 SFT 闭环见 [`what is trio`](examples/getting-started/what-is-trio/train.py)。
 - 最小 GRPO（同步 / 异步）训练闭环见 [`examples/rl/grpo/gsm8k/train.py`](examples/rl/grpo/gsm8k/train.py) 与 [`train_async.py`](examples/rl/grpo/gsm8k/train_async.py)。
 
 如需将训练完成的 LoRA 权重下载到本地（支持 Transformers+PEFT / vLLM / SGLang 部署），可直接使用 `trio` CLI：
@@ -110,7 +110,7 @@ trio checkpoint download trio://<run_id>/sampler_weights/<name> -o ./checkpoint
 
 ## 文档与资源
 
-- **PyTRIO 官方文档**：[docs.pytrio.com](https://docs.pytrio.com)（含快速开始、异步调用、多模态、自定义 Loss、权重管理与 CLI 手册）
+- **PyTRIO 官方文档**：[docs.pytrio.com](https://docs.pytrio.com)
 - **模型列表与定价**：[pytrio.cn/home/pricing](https://pytrio.cn/home/pricing)
 - **更新日志**：[docs.pytrio.com/changelog](https://docs.pytrio.com/changelog)
 
