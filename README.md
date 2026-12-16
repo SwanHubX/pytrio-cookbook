@@ -1,7 +1,7 @@
 <h1 align="center">PyTRIO Cookbook</h1>
 
 <div align="center">
-  <img src="assets/pytrio-cover.jpg" width="88%" alt="PyTRIO SDK & Cloud Training Workflow" />
+  <img src="assets/pytrio-infra.gif" width="88%" alt="PyTRIO SDK & Cloud Training Workflow" />
 </div>
 
 <div align="center">
