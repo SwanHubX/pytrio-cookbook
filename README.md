@@ -13,10 +13,11 @@
 
 </div>
 
-我们为社区提供一套面向远程大模型后训练与推理的工具与实践案例，主要包括 **`pytrio`** 与 **`pytrio-cookbook`**：
+我们为社区提供一套面向远程大模型后训练与推理的工具与实践案例，主要包括 **`pytrio`**、**`pytrio-cookbook`** 与 **[`triotune`](https://github.com/SwanHubX/triotune)**：
 
 - **`pytrio`** 是面向研究者与开发者的远程大模型训练与推理 Python SDK。你的本地代码负责数据准备、训练循环与环境交互，分布式前向/反向传播、优化器更新、采样与权重存储由 PyTRIO 云端自动弹性完成。
-- **`pytrio-cookbook`**（本仓库）是 PyTRIO 官方案例仓库，提供覆盖 SFT、偏好优化、强化学习、在线蒸馏与 Agentic RL 的真实可运行案例。与框架型仓库不同，**本仓库不做公共训练框架封装**——每个案例独立成目录、自带独立 `pyproject.toml` 并直接调用原生 `import pytrio as trio`，方便按需查阅、复制与二次改造（如需封装式训练框架，可参考 [triotune](https://github.com/SwanHubX/triotune)）。
+- **`pytrio-cookbook`**（本仓库）是 PyTRIO 官方案例仓库，提供覆盖 SFT、偏好优化、强化学习、在线蒸馏与 Agentic RL 的真实可运行案例。与框架型仓库不同，**本仓库不做公共训练框架封装**——每个案例独立成目录、自带独立 `pyproject.toml` 并直接调用原生 `import pytrio as trio`，方便按需查阅、复制与二次改造。
+- **[`triotune`](https://github.com/SwanHubX/triotune)** 是基于 PyTRIO 构建的原生后训练与强化学习框架，提供可复用的 Trainer 抽象、配置预设与主流算法实现（覆盖 SFT、PPO、GRPO、DPO、OPD 等），适合希望基于统一框架快速复用与扩展训练流水线的开发者。
 
 ---
 
