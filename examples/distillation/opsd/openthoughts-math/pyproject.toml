@@ -1,0 +1,13 @@
+[project]
+name = "pytrio-example-opsd-openthoughts-math"
+version = "0.1.0"
+description = "On-Policy Self-Distillation (OPSD) on OpenThoughts-Math with AIME25 evaluation on PyTRIO"
+requires-python = ">=3.11"
+dependencies = [
+    "pytrio>=0.2.11",
+    "datasets>=5.0.0",
+    "matplotlib",
+    "numpy",
+    "swanlab",
+    "tqdm",
+]

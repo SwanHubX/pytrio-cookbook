@@ -1,0 +1,34 @@
+# SWE-Gym + GRPO。按 README 跑 prepare.py，跳过 MONAI 的 53 道题，用剩下 10 个仓库的 240 道训练。
+# 参数说明见 docs/configuration.md；路径都相对本目录。
+
+model: Qwen/Qwen3.5-4B:peft:256k # PyTRIO 训练基座，也是独立 rollout 的默认模型
+harness: codex # claude_code / codex / kimi_code / pi / opencode / dsh
+tasks: tasks_240.py # 从 tasks.jsonl 读取完整训练题集
+
+steps: 60 # 240 道题打乱一次，每步顺序取 4 道，刚好一轮
+tasks_per_step: 4
+sessions_per_task: 16 # 组大小：每道题 16 个 session，每步一共 64 个
+concurrency: 32 # 服务器完整训练时，每步的 64 个 session 最多同时跑 32 个
+
+max_turns: 50 # 每个 session 最多请求模型这么多次
+max_tokens: 8192 # 每次回复最多生成多少 token
+thinking: true # 是否开启 Qwen thinking；训练和验证评测共用
+reasoning_budget: null # 思考 token 上限；例如 8192，但必须小于 max_tokens。null 表示不主动闭合
+mcp: null # 可选远程 MCP；格式见 docs/configuration.md，task["mcp"] 可覆盖
+temperature: 1.0
+top_p: 1.0
+timeout: 2400 # 一个 session 最多跑 40 分钟
+eval_timeout: 1200 # 评分最多跑 20 分钟（官方脚本会先重装仓库再跑测试）
+
+lora_rank: 32 # 从基座新建 LoRA 时的 rank；从 checkpoint 初始化或续训由 checkpoint 决定
+loss_fn: importance_sampling # importance_sampling / ppo / cispo / dro
+loss_fn_config: null # 所选 loss 的 PyTRIO 参数；null 表示默认
+lr: 4.0e-5 # LoRA（rank 32）+ Adam 下的量级。Polar 的 1e-6 是全参数训练的值，放到这里几十步内看不出变化
+save_every: 6 # 每 6 步存一次，包含第 30 步和第 60 步的检查点
+init_from: null # 可选 Train checkpoint URI：加载权重，从 step 0 开始新训练，不恢复优化器
+resume: null # 填上次的 runs/<时间> 目录就从断点接着训；与 init_from 互斥
+
+swanlab: # 原样展开成 swanlab.init 的关键字参数；不想上传就把 mode 改成 offline（先存本地）或 disabled
+  project: rondo-rl
+  name: swegym-grpo
+  mode: online

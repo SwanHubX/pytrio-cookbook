@@ -27,6 +27,10 @@ logs/
 outputs/
 checkpoints/
 results/
+eval-results/
+eval_results/
+eval_result/
+runs/
 eval-results*.json
 *.tar
 *.tar.gz

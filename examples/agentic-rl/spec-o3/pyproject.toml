@@ -1,0 +1,19 @@
+[project]
+name = "pytrio-example-spec-o3"
+version = "0.1.0"
+description = "Spec-o3 multimodal astronomical spectrum tool-use Agent (Cold-start SFT + GRPO) on PyTRIO"
+requires-python = ">=3.11"
+dependencies = [
+    "pytrio>=0.2.11",
+    "huggingface_hub",
+    "matplotlib",
+    "numpy",
+    "pillow",
+    "pyarrow",
+    "python-dotenv",
+    "swanlab",
+    "torch",
+    "torchvision",
+    "tqdm",
+    "transformers",
+]

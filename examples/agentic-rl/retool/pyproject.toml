@@ -1,0 +1,14 @@
+[project]
+name = "pytrio-example-retool"
+version = "0.1.0"
+description = "ReTool code-interlaced mathematical reasoning Agentic RL with local Python sandbox on PyTRIO"
+requires-python = ">=3.11"
+dependencies = [
+    "pytrio>=0.2.11",
+    "datasets>=5.0.0",
+    "math-verify>=0.9.0",
+    "matplotlib",
+    "numpy",
+    "swanlab",
+    "tqdm",
+]

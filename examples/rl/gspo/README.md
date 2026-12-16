@@ -6,4 +6,4 @@
 
 | 任务 | 目录 | 形态 | 说明 | 官方文档 | 状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| DAPO-Math 数学推理 | [`dapo-math/`](dapo-math/) | 多文件项目 | DAPO-Math 训练 + AIME25 评测，含自定义 `loss.py` | [文档](https://docs.pytrio.com/examples/rl/gspo) | 🚧 骨架就绪 |
+| DAPO-Math 数学推理 | [`dapo-math/`](dapo-math/) | 多文件项目 | DAPO-Math 训练 + AIME25 评测，含自定义 `loss.py` | [文档](https://docs.pytrio.com/examples/rl/gspo) | ✅ 可运行 |

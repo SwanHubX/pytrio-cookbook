@@ -1,0 +1,11 @@
+[project]
+name = "pytrio-example-swegym"
+version = "0.1.0"
+description = "SWE-Gym coding harness GRPO task configuration and data preparation for PyTRIO + Rondo-RL"
+requires-python = ">=3.11"
+dependencies = [
+    "pytrio>=0.2.12",
+    "huggingface_hub",
+    "pyarrow",
+    "pyyaml",
+]

@@ -1,0 +1,16 @@
+[project]
+name = "pytrio-example-gspo-dapo-math"
+version = "0.1.0"
+description = "GSPO (Group Sequence Policy Optimization) on DAPO-Math using PyTRIO forward_backward_custom"
+requires-python = ">=3.11"
+dependencies = [
+    "pytrio>=0.2.11",
+    "datasets>=5.0.0",
+    "math-verify>=0.9.0",
+    "matplotlib",
+    "numpy",
+    "pyarrow",
+    "swanlab",
+    "torch",
+    "tqdm",
+]

@@ -1,0 +1,14 @@
+[project]
+name = "pytrio-example-agentopsd"
+version = "0.1.0"
+description = "AgentOPSD: On-Policy Self-Distillation for long-horizon ALFWorld agents using SkillBank on PyTRIO"
+requires-python = ">=3.13"
+dependencies = [
+    "pytrio>=0.2.11",
+    "alfworld==0.4.2",
+    "spacy==3.8.13",
+    "matplotlib",
+    "numpy",
+    "swanlab",
+    "tqdm",
+]

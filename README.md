@@ -57,7 +57,7 @@ uv run python train.py
 
 ## 案例总览
 
-> 状态说明：`✅ 可运行` 表示案例代码已就位；`🚧 骨架就绪` 表示目录与文档结构已按规范初始化，正在迁入/整理代码。
+当前已收录 PyTRIO 官方文档全部 **6 大类 16 个案例**，均按独立 `pyproject.toml` + `README.md` 自包含组织。
 
 ### 1. 入门（`getting-started/`）
 
@@ -70,7 +70,7 @@ uv run python train.py
 | 案例 | 目录 | 形态 | 关键特性 / 核心 API | 官方文档 | 状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Chat-甄嬛 | [`examples/sft/chat-huanhuan`](examples/sft/chat-huanhuan/) | 同步 + 异步 | 角色扮演微调、assistant-only mask、SwanLab | [文档](https://docs.pytrio.com/examples/sft/chat_huanhuan) | ✅ 可运行 |
-| Decision Model Jev | [`examples/sft/decision-model-jev`](examples/sft/decision-model-jev/) | 多文件项目 | 稀疏 marker SFT、自定义 Jinja、`prompt_logprobs`、温度校准 | [文档](https://docs.pytrio.com/examples/sft/decision-model-jev) | 🚧 骨架就绪 |
+| Decision Model Jev | [`examples/sft/decision-model-jev`](examples/sft/decision-model-jev/) | 多文件项目 | 稀疏 marker SFT、自定义 Jinja、`prompt_logprobs`、温度校准 | [文档](https://docs.pytrio.com/examples/sft/decision-model-jev) | ✅ 可运行 |
 
 ### 3. 偏好优化（`preference/`）
 
@@ -84,26 +84,26 @@ uv run python train.py
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [GRPO](examples/rl/grpo/) | GSM8K 数学推理 | [`examples/rl/grpo/gsm8k`](examples/rl/grpo/gsm8k/) | 同步 + 异步 | group-relative advantage、内置 `importance_sampling` | [文档](https://docs.pytrio.com/examples/rl/grpo) | ✅ 可运行 |
 | [GRPO](examples/rl/grpo/) | GeoQA 多模态几何 | [`examples/rl/grpo/vision-geoqa`](examples/rl/grpo/vision-geoqa/) | 多文件项目 | 多模态 `ImageChunk`、视觉 RLVR、异步训练与评测 | [文档](https://docs.pytrio.com/examples/rl/vision-grpo) | ✅ 可运行 |
-| [GSPO](examples/rl/gspo/) | DAPO-Math 序列级裁剪 | [`examples/rl/gspo/dapo-math`](examples/rl/gspo/dapo-math/) | 多文件项目 | `forward_backward_custom`、序列级重要性比率裁剪 | [文档](https://docs.pytrio.com/examples/rl/gspo) | 🚧 骨架就绪 |
+| [GSPO](examples/rl/gspo/) | DAPO-Math 序列级裁剪 | [`examples/rl/gspo/dapo-math`](examples/rl/gspo/dapo-math/) | 多文件项目 | `forward_backward_custom`、序列级重要性比率裁剪 | [文档](https://docs.pytrio.com/examples/rl/gspo) | ✅ 可运行 |
 
 ### 5. 在线蒸馏（`distillation/`）
 
 | 算法 | 任务 / 案例 | 目录 | 形态 | 关键特性 / 核心 API | 官方文档 | 状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [OPD](examples/distillation/opd/) | DeepMath 数学推理 | [`examples/distillation/opd/deepmath`](examples/distillation/opd/deepmath/) | 同步 + 异步 | Teacher `compute_logprobs`、reverse KL、`importance_sampling` | [文档](https://docs.pytrio.com/examples/distillation/opd) | ✅ 可运行 |
-| [OPD](examples/distillation/opd/) | 医疗多阶段 / 双教师 | [`examples/distillation/opd/medical`](examples/distillation/opd/medical/) | 多文件项目 | 多阶段 SFT + SAR-OPD + 双教师 IDT-OPD、内置 `ppo` | [文档](https://docs.pytrio.com/examples/distillation/medical-opd) | 🚧 骨架就绪 |
-| [OPSD](examples/distillation/opsd/) | OpenThoughts-Math 自蒸馏 | [`examples/distillation/opsd/openthoughts-math`](examples/distillation/opsd/openthoughts-math/) | 多文件项目 | 同源特权 Teacher、`compute_logprobs_async`、同步 + 异步 | [文档](https://docs.pytrio.com/examples/distillation/opsd) | 🚧 骨架就绪 |
+| [OPD](examples/distillation/opd/) | 医疗多阶段 / 双教师 | [`examples/distillation/opd/medical`](examples/distillation/opd/medical/) | 多文件项目 | 多阶段 SFT + SAR-OPD + 双教师 IDT-OPD、内置 `ppo` | [文档](https://docs.pytrio.com/examples/distillation/medical-opd) | ✅ 可运行 |
+| [OPSD](examples/distillation/opsd/) | OpenThoughts-Math 自蒸馏 | [`examples/distillation/opsd/openthoughts-math`](examples/distillation/opsd/openthoughts-math/) | 多文件项目 | 同源特权 Teacher、`compute_logprobs_async`、同步 + 异步 | [文档](https://docs.pytrio.com/examples/distillation/opsd) | ✅ 可运行 |
 
 ### 6. 智能体强化学习（`agentic-rl/`）
 
 | 案例 | 目录 | 形态 | 关键特性 / 核心 API | 官方文档 | 状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Search-R1 | [`examples/agentic-rl/search-r1`](examples/agentic-rl/search-r1/) | 多文件项目 | 多轮搜索工具调用、外部搜索 API、observation mask | [文档](https://docs.pytrio.com/examples/agentic-rl/search-r1) | 🚧 骨架就绪 |
-| ReTool | [`examples/agentic-rl/retool`](examples/agentic-rl/retool/) | 多文件项目 | 代码解释器工具、本地 subprocess 沙箱、动态 micro-batch | [文档](https://docs.pytrio.com/examples/agentic-rl/retool) | 🚧 骨架就绪 |
-| ALFWorld | [`examples/agentic-rl/alfworld`](examples/agentic-rl/alfworld/) | 多文件项目 | 长轨迹具身文本环境（TextWorld/PDDL）、内置 `ppo` | [文档](https://docs.pytrio.com/examples/agentic-rl/alfworld) | 🚧 骨架就绪 |
-| Spec-o3 | [`examples/agentic-rl/spec-o3`](examples/agentic-rl/spec-o3/) | 多文件项目 | 多模态天文光谱缩放工具、Cold-start SFT + 工具 RL | [文档](https://docs.pytrio.com/examples/agentic-rl/spec-o3) | 🚧 骨架就绪 |
-| SWE-Gym | [`examples/agentic-rl/swegym`](examples/agentic-rl/swegym/) | 外部 Harness 集成 | 对接 Rondo-RL + Codex + Docker 仓库环境、GRPO | [文档](https://docs.pytrio.com/examples/agentic-rl/swegym) | 🚧 骨架就绪 |
-| AgentOPSD | [`examples/agentic-rl/agentopsd`](examples/agentic-rl/agentopsd/) | 多文件项目 | Python ≥ 3.13、ALFWorld + SkillBank、同快照自蒸馏 | [文档](https://docs.pytrio.com/examples/agentic-rl/agentopsd) | 🚧 骨架就绪 |
+| Search-R1 | [`examples/agentic-rl/search-r1`](examples/agentic-rl/search-r1/) | 多文件项目 | 多轮搜索工具调用、DeepSeek / Wikipedia / Keenable 后端、observation mask | [文档](https://docs.pytrio.com/examples/agentic-rl/search-r1) | ✅ 可运行 |
+| ReTool | [`examples/agentic-rl/retool`](examples/agentic-rl/retool/) | 多文件项目 | 代码解释器工具、本地 subprocess 沙箱、动态 micro-batch | [文档](https://docs.pytrio.com/examples/agentic-rl/retool) | ✅ 可运行 |
+| ALFWorld | [`examples/agentic-rl/alfworld`](examples/agentic-rl/alfworld/) | 多文件项目 | 长轨迹具身文本环境（TextWorld/PDDL）、内置 `ppo` | [文档](https://docs.pytrio.com/examples/agentic-rl/alfworld) | ✅ 可运行 |
+| Spec-o3 | [`examples/agentic-rl/spec-o3`](examples/agentic-rl/spec-o3/) | 多文件项目 | 多模态天文光谱缩放工具、Cold-start SFT + 工具 RL | [文档](https://docs.pytrio.com/examples/agentic-rl/spec-o3) | ✅ 可运行 |
+| SWE-Gym | [`examples/agentic-rl/swegym`](examples/agentic-rl/swegym/) | 外部 Harness 集成 | 对接 Rondo-RL + Codex + Docker 仓库环境、GRPO | [文档](https://docs.pytrio.com/examples/agentic-rl/swegym) | ✅ 可运行 |
+| AgentOPSD | [`examples/agentic-rl/agentopsd`](examples/agentic-rl/agentopsd/) | 多文件项目 | Python ≥ 3.13、ALFWorld + SkillBank、同快照自蒸馏 | [文档](https://docs.pytrio.com/examples/agentic-rl/agentopsd) | ✅ 可运行 |
 
 ---
 

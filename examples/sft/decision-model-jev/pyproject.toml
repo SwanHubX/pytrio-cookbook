@@ -1,0 +1,12 @@
+[project]
+name = "pytrio-example-decision-model-jev"
+version = "0.1.0"
+description = "Decision Model Jev: sparse marker SFT, candidate probability inference, and temperature calibration on PyTRIO"
+requires-python = ">=3.11"
+dependencies = [
+    "pytrio>=0.2.11",
+    "datasets>=5.0.0",
+    "numpy",
+    "swanlab",
+    "tqdm",
+]

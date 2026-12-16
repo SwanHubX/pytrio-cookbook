@@ -6,4 +6,4 @@
 
 | 任务 | 目录 | 形态 | 说明 | 官方文档 | 状态 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| OpenThoughts-Math 数学自蒸馏 | [`openthoughts-math/`](openthoughts-math/) | 多文件项目 | 含同步/异步训练与 AIME25 评测 | [文档](https://docs.pytrio.com/examples/distillation/opsd) | 🚧 骨架就绪 |
+| OpenThoughts-Math 数学自蒸馏 | [`openthoughts-math/`](openthoughts-math/) | 多文件项目 | 含同步/异步训练与 AIME25 评测 | [文档](https://docs.pytrio.com/examples/distillation/opsd) | ✅ 可运行 |

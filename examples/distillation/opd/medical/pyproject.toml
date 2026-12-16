@@ -1,0 +1,16 @@
+[project]
+name = "pytrio-example-opd-medical"
+version = "0.1.0"
+description = "Multi-stage Medical SFT, SAR-OPD, and Dual-Teacher IDT-OPD on PyTRIO"
+requires-python = ">=3.11"
+dependencies = [
+    "pytrio>=0.2.11",
+    "datasets>=5.0.0",
+    "huggingface_hub",
+    "matplotlib",
+    "numpy",
+    "openai",
+    "python-dotenv",
+    "swanlab",
+    "tqdm",
+]
